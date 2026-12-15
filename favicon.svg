@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <ellipse cx="16" cy="16" rx="15" ry="12" fill="#7FD7FB"/>
-  <ellipse cx="16" cy="16" rx="12.5" ry="9.5" fill="#FDFDFD"/>
-  <circle cx="16" cy="16" r="6" fill="#7FD7FB"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(1 -4) scale(.97 1.12)"><clipPath id="c"><path d="M5 35C15 17 42 9 59 28C51 46 22 56 5 35Z"/></clipPath><path d="M5 35C15 17 42 9 59 28C51 46 22 56 5 35Z" fill="#FFFFFF"/><circle cx="38" cy="33" r="12" fill="#0698E9" clip-path="url(#c)"/><path d="M5 35C15 17 42 9 59 28C51 46 22 56 5 35Z" fill="none" stroke="#0698E9" stroke-width="5" stroke-linejoin="round"/></g></svg>
