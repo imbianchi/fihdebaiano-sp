@@ -3,13 +3,43 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#FDFDFD" />
-    <link rel="icon" href="favicon.ico" sizes="any" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-    <title>Fih de Baiano</title>
+    <title>Fih de Baiano — Ilustração digital e xilogravura</title>
+    <meta name="description" content="Fih de Baiano é Gabriel de Menezes, artista de Londrina, Paraná. Ilustração digital e xilogravura." />
+    <link rel="canonical" href="https://fihdebaiano.com.br/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://fihdebaiano.com.br/" />
+    <meta property="og:title" content="Fih de Baiano — Ilustração digital e xilogravura" />
+    <meta property="og:description" content="Fih de Baiano é Gabriel de Menezes, artista de Londrina, Paraná. Ilustração digital e xilogravura." />
+    <meta property="og:image" content="https://fihdebaiano.com.br/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Gabriel de Menezes",
+        "alternateName": "Fih de Baiano",
+        "jobTitle": "Artista de ilustração digital e xilogravura",
+        "url": "https://fihdebaiano.com.br/",
+        "image": "https://fihdebaiano.com.br/og-image.jpg",
+        "homeLocation": { "@type": "Place", "name": "Londrina, Paraná, Brasil" },
+        "sameAs": [
+          "https://www.instagram.com/fihdebaiano/",
+          "https://www.colab55.com/@demenezesgabriel"
+        ]
+      }
+    </script>
     <style>
       :root {
-        --bg: #FDFDFD;
+        --bg: #FFFFFF;
         --fg: #111111;
         --instagram-size: clamp(28px, 6vw, 40px);
         --instagram-offset: max(16px, env(safe-area-inset-bottom));
@@ -38,15 +68,17 @@
       main {
         position: fixed;
         inset: 0;
-        display: grid;
-        place-items: center;
       }
 
       #hero {
+        position: absolute;
+        inset: 0;
         width: 100%;
         height: 100%;
         object-fit: contain;
         background: var(--bg);
+        /* lift the video's off-white (compression noise) to pure white so its edges disappear */
+        filter: brightness(1.03);
         display: block;
       }
 
@@ -73,6 +105,13 @@
       #instagram-link svg {
         width: var(--instagram-size);
         height: var(--instagram-size);
+      }
+
+      /* short landscape screens: keep the art clear of the Instagram icon */
+      @media (max-height: 360px) {
+        #hero {
+          height: calc(100% - 56px);
+        }
       }
 
       @media (prefers-reduced-motion: reduce) {
